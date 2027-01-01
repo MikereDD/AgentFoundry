@@ -1,0 +1,40 @@
+# Generated executables and build output
+/dist/
+/atk
+/atk.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+*.coverprofile
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local editor configuration
+/.idea/
+/.vscode/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+/secrets/
+/credentials/
+
+# Historical evidence is intentionally retained.
+# Inspect evidence for sensitive information before staging.

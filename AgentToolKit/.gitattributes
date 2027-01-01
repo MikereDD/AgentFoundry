@@ -1,0 +1,8 @@
+# Preserve exact working-tree bytes by default.
+* -text
+
+# Executable Git hooks require LF line endings.
+.githooks/* text eol=lf
+
+# Historical evidence must retain original bytes.
+evidence/** -text
