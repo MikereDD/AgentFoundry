@@ -33,6 +33,7 @@ For example, a release checklist may include a publish step. If the assignment e
 | AgentProtocol | Assignment lifecycle, checkpoints, recovery, review, qualification and release procedures | Uses policy constraints to define steps, required evidence and decision points | Does not decide who holds authority or grant an approval. |
 | AgentCodex | Development standards, initialization guidance, examples, templates, provider notes and lessons | Maps policy and procedure references to practical resources | A template cannot add a gate or make a tool mandatory. |
 | AgentOrchestrator | Coordination design: assignment routing, ownership, context transfer, shared status and review scheduling | Uses protocol states and recorded decisions to coordinate participants | Cannot redefine a state, approve its own work or override a hold. |
+| AgentToolKit | Native deterministic operational tooling: read-only system/process/session/historical-telemetry observation and versioned reporting | Produces structured observations and explicit failures without fabricating unavailable values | Holds no governance, approval or autonomous orchestration authority; strictly independent of AgentZero and optional profiles. |
 
 AgentFoundry owns the integration vocabulary and lifecycle across these components. The dependency runs from governance to procedure. Guidance and coordination both depend on that contract; neither is required to interpret governance. A manual, single-agent workflow needs no coordinator software.
 
@@ -137,6 +138,7 @@ The approved layout separates four core responsibilities and an optional profile
 | AgentCodex | `AgentCodex/README.md`, `AgentCodex/CODEX.md`, `AgentCodex/GETTING-STARTED.md`, `AgentCodex/Standards/`, `AgentCodex/Templates/`, `AgentCodex/Examples/` | Adopted practical guidance, independently verified at document level. Its recommendations are not mandatory requirements. Privately integrated. |
 | AgentZero | `AgentZero/README.md`, `AgentZero/PROFILE.md`, `AgentZero/Preferences/`, `AgentZero/Experiments/`, `AgentZero/Observations/`, `AgentZero/Examples/` | Optional customization profile, not a core component. Adopted, inactive and independently verified at document level. Privately integrated. |
 | AgentOrchestrator | `AgentOrchestrator/README.md`, `AgentOrchestrator/ORCHESTRATOR.md` | Adopted coordination architecture, independently reviewed at document level. No software exists. Privately integrated. |
+| AgentToolKit | `AgentToolKit/README.md`, `AgentToolKit/ARCHITECTURE.md`, `AgentToolKit/INTEGRATION.md`, `AgentToolKit/go.mod`, `AgentToolKit/cmd/atk/`, `AgentToolKit/internal/` | Native deterministic tooling component integrated from the independently accepted EXP-007 laboratory foundation (`155023b4` / `eb859fc`); independent of AgentZero. Native Linux AMD64 execution remains deferred; laboratory binaries are non-distributable. |
 | Governance case study | `AgentCodex/CaseStudies/AGENT-SCOPE-001-CADENCE-V1.9.0.md` | A preserved lesson, not policy. |
 | Future objectives | `BACKLOG.md` | Ideas preserved for later decisions, not assignments. |
 

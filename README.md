@@ -44,6 +44,7 @@ AgentFoundry connects four areas of responsibility across the development lifecy
 | AgentProtocol | How does work proceed? | Assignments, checkpoints, verification, handoffs, review and release procedures. |
 | AgentCodex | What can help with the task? | Standards, templates, technical guidance, examples and lessons learned. |
 | AgentOrchestrator | Who is doing what? | Coordination of assignments, shared state and review across people and agents. It is used by hand; no orchestration software exists. |
+| AgentToolKit | What are the observed facts? | Native deterministic read-only diagnostics, versioned reporting and explicit failure handling. Independent of AgentZero; holds no governance, authorization or orchestration authority. |
 
 All four have adopted document-level foundations. That is not operational qualification: practical validation began under M05 and is suspended, and the framework has not completed operational qualification. Adopting AgentCodex did not make its recommendations mandatory or its templates compulsory, and coordinating work through AgentOrchestrator gives no one extra authority.
 
@@ -71,6 +72,7 @@ Repository paths start at the repository root, even in nested documents. Use for
 - Read `AgentDoctrine/README.md` for the binding doctrine and standalone policies. Start with `AgentProtocol/README.md` for the adopted manual workflow.
 - See `AgentCodex/README.md` for practical guidance on development methods, model and reasoning selection, resource use and continuous improvement, along with optional templates and examples.
 - Coordinating several assignments, people or agents? See `AgentOrchestrator/README.md`. For one agent and one task, you can skip it.
+- Need deterministic read-only diagnostics or reporting? See `AgentToolKit/README.md` and `AgentToolKit/INTEGRATION.md`. AgentToolKit is a native foundation component independent of AgentZero.
 - Working on AgentFoundry itself? Read `AGENTS.md` and the mandatory Git attribution policy `GIT-ATTRIBUTION-POLICY.md` in full before Git operations. These requirements carry forward to delegated work.
 
 AgentFoundry applies the same approach to its own development: narrow assignments, inspectable changes, explicit limitations and a human decision before proceeding.

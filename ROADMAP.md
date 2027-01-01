@@ -10,6 +10,8 @@ Each completion gate concerns evidence submitted for review. Each approval gate 
 
 **AgentZero placement:** Define the limits in M02 and the handoff in M03. Develop the optional AgentZero reference profile in M04 alongside reusable examples, not as a dependency of AgentCodex. Validate it in M05 before considering automation. No separate milestone is proposed.
 
+**AgentToolKit foundation integration:** The independently accepted AgentToolKit laboratory foundation (EXP-007 commit `155023b4`, preparation commit `eb859fc`) has been integrated into `AgentToolKit/` as a native foundation component independent of AgentZero, preserving its documented limitations (including deferred native Linux AMD64 execution and non-distributable laboratory binaries). This integration does not alter M05–M08 milestone status or public publication holds.
+
 ## M01 — AgentFoundry foundation
 
 M01 was accepted under its original criteria. The reference check below applies to subsequent corrections under D22, not retroactively to the accepted candidate.
